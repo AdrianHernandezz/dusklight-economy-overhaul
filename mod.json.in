@@ -1,0 +1,9 @@
+{
+  "id": "com.dusklightmods.vendor_prices",
+  "name": "Economy Overhaul",
+  "version": "@PROJECT_VERSION@",
+  "author": "ahrbro",
+  "description": "Rebalances Twilight Princess's economy with eight presets, from Poor to Wealthy plus Vanilla: shop prices (including real-world inflation), Rupee drops, minigame payouts, Agitha's rewards and the Magic Armor's costs. Prices and capacities in text match, wallets are bigger, and the Magic Armor and Blue Potion can be held back until later dungeons. Works with Custom Capacities.",
+  "icon": "res/icon.png",
+  "banner": "res/banner.png"
+}
